@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Mini Sim Agent</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Mini Sim Agent</h1>
+      <form id="f">
+        <input
+          id="q"
+          placeholder='Try: "What is (2+3)*7? Use the calculator"'
+          autocomplete="off"
+        />
+        <button type="submit">Run</button>
+      </form>
+
+      <section id="result">
+        <h2>Answer</h2>
+        <pre id="answer">—</pre>
+      </section>
+
+      <section id="trace">
+        <h2>Trace</h2>
+        <ul id="events"></ul>
+      </section>
+
+      <!-- NEW: Visual workflow -->
+      <section id="workflow">
+        <h2>Workflow</h2>
+        <div id="graph"></div>
+      </section>
+    </main>
+
+    <!-- Mermaid for graph rendering -->
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+    <script src="/client.js"></script>
+  </body>
+</html>

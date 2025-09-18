@@ -1,0 +1,16 @@
+version: "3.9"
+
+services:
+  agent:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: mini-sim-agent
+    environment:
+      # Talk to Ollama running on your Windows host:
+      OLLAMA_BASE_URL: http://host.docker.internal:11434
+      MODEL: deepseek-r1:8b
+      PORT: 8080
+    ports:
+      - "8080:8080"
+    restart: unless-stopped

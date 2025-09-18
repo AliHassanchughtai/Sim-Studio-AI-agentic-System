@@ -1,0 +1,26 @@
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body {
+  font-family: system-ui, Segoe UI, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+main {
+  max-width: 880px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+h1 { margin: 0 0 16px; font-weight: 700; }
+form { display: flex; gap: 8px; margin: 12px 0 24px; }
+form input {
+  flex: 1; padding: 12px 14px;
+  border-radius: 10px; border: 1px solid #bbb;
+}
+form button {
+  padding: 12px 18px; border-radius: 10px; border: 1px solid #bbb; cursor: pointer;
+}
+section { margin-top: 22px; }
+pre {
+  background: #f6f6f7; padding: 12px; border-radius: 10px; white-space: pre-wrap;
+}
+ul { padding-left: 18px; line-height: 1.5; }
